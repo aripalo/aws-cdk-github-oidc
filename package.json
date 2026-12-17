@@ -46,7 +46,7 @@
     "organization": true
   },
   "devDependencies": {
-    "@alma-cdk/construct-library": "2.3.0",
+    "@alma-cdk/construct-library": "2.4.1",
     "@aws-cdk/cloud-assembly-schema": "^48.20.0",
     "@aws-cdk/integ-runner": "2.197.4",
     "@aws-cdk/integ-tests-alpha": "2.220.0-alpha.0",
@@ -94,12 +94,12 @@
     "openid-connect"
   ],
   "engines": {
-    "node": ">= 22 <= 26"
+    "node": ">= 22.13.0 <= 26"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "11.19.0",
+      "version": "12.23.0",
       "onFail": "warn"
     }
   },
@@ -110,7 +110,7 @@
     "access": "public"
   },
   "version": "0.0.0",
-  "packageManager": "pnpm@11.19.0",
+  "packageManager": "pnpm@12.23.0",
   "jest": {
     "coverageProvider": "v8",
     "testMatch": [
