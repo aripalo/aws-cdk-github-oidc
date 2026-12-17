@@ -23,7 +23,7 @@ The app reads `MIGRATION_PHASE` and switches provider implementation:
 From this directory:
 
 ```sh
-corepack use pnpm@10.19.0
+corepack use pnpm@12.23.0
 pnpm install
 ```
 
