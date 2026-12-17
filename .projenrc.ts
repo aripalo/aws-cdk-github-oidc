@@ -36,9 +36,14 @@ const project = new AlmaCdkConstructLibrary({
     // jsii-rosetta 6.0.16 carries the stream-json fix (GHSA-528h-pc64-c93x);
     // it ages past minimumReleaseAge on its own at 2026-09-24T00:24Z.
     minimumReleaseAgeExclude: ["jsii-rosetta@6.0.16"],
-    // @istanbuljs/load-nyc-config is dormant; its ^3.13.1 range still resolves
-    // to a js-yaml vulnerable to GHSA-2883-xcg3-v3hh.
-    overrides: { "js-yaml@<3.15.2": "3.15.2" },
+    overrides: {
+      // @istanbuljs/load-nyc-config is dormant; its ^3.13.1 range still resolves
+      // to a js-yaml vulnerable to GHSA-2883-xcg3-v3hh.
+      "js-yaml@<3.15.2": "3.15.2",
+      // eslint-import-resolver-typescript@2 depends on glob@^7, which has no fix
+      // for GHSA-c6wh-w8c3-cv3g; glob 14 still exports the sync() it calls.
+      "glob@<9": "^14.0.6",
+    },
     trustPolicyExclude: ["jsii@5.9.3", "jsii@6.0.14"],
     allowBuilds: { lefthook: true, esbuild: true, "@parcel/watcher": true },
   },
