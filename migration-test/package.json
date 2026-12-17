@@ -1,7 +1,7 @@
 {
   "name": "migration-test",
   "private": true,
-  "packageManager": "pnpm@10.19.0",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "build": "tsc --noEmit",
     "cdk": "pnpm exec cdk",
@@ -12,13 +12,13 @@
   },
   "dependencies": {
     "aws-cdk-github-oidc": "^2.4.1",
-    "aws-cdk-lib": "2.220.0",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "^10.3.0"
   },
   "devDependencies": {
     "@types/node": "^20",
-    "aws-cdk": "^2",
-    "tsx": "^4",
+    "aws-cdk": "^2.1150.0",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }

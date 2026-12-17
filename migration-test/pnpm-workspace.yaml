@@ -13,9 +13,9 @@ trustPolicyExclude:
 nodeLinker: hoisted
 resolutionMode: highest
 strictDepBuilds: true
-onlyBuiltDependencies:
-  - unrs-resolver
-  - lefthook
-  - esbuild
+allowBuilds:
+  unrs-resolver: true
+  lefthook: true
+  esbuild: true
 blockExoticSubdeps: true
 overrides: {}
